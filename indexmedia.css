@@ -1,0 +1,1964 @@
+
+/*======================= media queries for mobile ===========================*/
+/* for tablet */
+
+@media (min-width: 768px) and (max-width: 1024px)
+{
+.step h3 {
+    font-size: 11px;
+    margin-bottom: 5px;
+}
+.about-image-wrapper {
+    position: relative;
+    width:41px;
+    height: 388px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #007bff 0%, #0056b3 100%);
+    display: flex;
+    justify-content: center;
+     align-items: center; 
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+
+    /*=====================================home================================*/
+    .hero-content {
+         margin-bottom: 0px; 
+         margin-left: 0px; 
+         margin-right: 0px; 
+          margin-top:170px
+    }
+    .large-o {
+    font-size: 211px;
+    font-weight: bold;
+    color: #007bff;
+    line-height: .8;
+}
+    .hero{
+        flex-direction: column-reverse !important;
+    }
+    
+    .text-content1 {
+    margin-top:130px
+}
+.logo-container1 {
+    display: none;
+}
+.swiper-wrapper1 {
+    display:grid;
+    grid-template-columns:1fr 1fr  ;
+}
+.home-service-card {
+    position: relative;
+    display: flex;
+    
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    overflow: hidden;
+    transition: color 0.4s ease;
+    z-index: 1;
+    height: 240px;
+}
+.home-service-card img{
+    width:35% !important;
+}
+.title {
+    font-size: 30px;
+    color: #1f2937;
+    margin-top: 13px;
+    margin-bottom: 15px;
+    line-height: 1.3;
+}
+.mobile-app-section {
+    flex-direction:row-reverse !important;
+    padding:100px 40px
+}
+.small-images {
+    display:none
+}
+.testimonial-images-wrapper {
+    display:none
+}
+.filter-btn.text-sm.px-4.py-2.rounded-full.border.border-gray-300.transition-all.duration-300.ease-in-out.hover\:bg-lime-500.hover\:text-white.hover\:border-lime-500.focus\:outline-none {
+    padding:30px;
+    margin-block:10px
+}
+
+.text-xl.font-semibold.text-gray-700.mb-8 {
+    margin-block:20px
+}
+
+.image-circle-wrapper img {
+    width: 35% !important;
+        height: auto !important;
+        max-width: 100% !important;
+}
+
+
+.content-wrapper {
+    flex-direction:column-reverse !important
+}
+    .right-image img{
+        width: 51% !important;
+    }
+
+/*=========================================about us ===============================*/
+    .about-container {
+        flex-direction: column-reverse !important;
+        text-align: center;
+    }
+.about-us-section {
+        flex-direction: column;
+        padding: 100px 20px;
+    }
+
+
+.schedule-btn2.btn1 {
+    display:none
+}
+
+
+    .card {
+         min-width: calc(50% - 10px);
+    }
+
+    .testimonial-card {
+        flex: 0 0 90%; /* On mobile, show one card at a time */
+    }
+
+    .testimonials-section {
+        padding: 50px 20px;
+    }
+    .main-container {
+        display: grid;
+        place-items: center;
+    }
+    .newsletter-section {
+        margin-top: 40px;
+    }
+    .testimonial-card {
+        flex: 0 0 90%; /* On mobile, show one card at a time */
+    }
+
+    .testimonials-section {
+        padding: 50px 20px;
+    }
+
+    /* Adjust positioning for mobile if needed */
+    .card-header-circle {
+        left: 10px; /* Adjust for smaller screens */
+         background:#704214; 
+    }
+    .card-header-circle {
+     background:#704214  !important; 
+    }
+    .client-info {
+        left: 100px; /* Adjust for smaller screens */
+        top: 25px;
+    }
+    
+    .card-content {
+        padding-left: 120px; /* Adjust padding for smaller screens */
+    }
+    .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+    }
+     .contact-section {
+        flex-direction: column;
+        padding: 0;
+    }
+
+    .contact-left, .contact-right {
+        
+        border-radius: 0;
+    }
+
+    .contact-left {
+        border-top-left-radius: 15px;
+        border-top-right-radius: 15px;
+        border-bottom-left-radius: 0;
+    }
+
+    form .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    form input {
+        margin-bottom: 1rem;
+    }
+     .main-image,
+    .image-container1,
+    .about-image-wrapper,
+    .content-container,
+    .hero,
+    .container,
+    .about-us-section,
+    .top-services-section,
+    .main-container {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+        margin: 0 !important;
+    }
+    img {
+        width: 100% !important;
+        height: auto !important;
+        max-width: 100% !important;
+    }
+     /* === Nav Bar (Header) Styles === */
+    .header {
+        padding: 15px 30px;
+        width:100%
+        
+    }
+    
+    .nav-menu {
+        gap: 20px;
+    }
+    
+    
+    .schedule-btn {
+        padding: 10px 20px;
+    
+    }
+    
+    /* === home ============================================Hero Section Styles === */
+    
+    .large-e {
+    font-weight: 700;
+    color: #1877F2;
+    line-height: 1;
+    margin-right: 172px;
+    font-size: 151px;
+    position: relative;
+    top: -34px;
+}
+    
+.hero-image img {
+        width: 100% !important;
+        height: 100% !important;
+    }
+     .xpert-text, .main-heading {
+        position: static;
+        left: auto;
+    }
+    
+    h1.main-heading {
+          position:relative;
+          left:70px;
+     }
+    
+     span.xpert-text {
+          position:relative;
+          left:40px
+      }
+ 
+    .xpert-text, .main-heading {
+        font-size: 40px;
+    }
+    .description{
+        text-align: justify;
+    }
+   
+    
+    .service-paragraph {
+    margin-left:40px;
+    margin-right:60px
+}
+   
+    .hero-image img {
+        width: 100% !important;
+        height: 100% !important;
+    }
+    img.profile-image {
+    position:absolute;
+    top:38px;
+    left:42px
+       }
+
+    .image-container {
+    position:relative;
+    top: 80px;
+     }
+     .cta-buttons button{
+        display:block;
+        position:relative;
+        left:-30px;
+         
+     }
+     .cta-buttons{
+             width: 300px;
+     }
+    
+    /* === About Us Section Styles === */
+    .about-us-section {
+        flex-direction: column;
+    }
+
+    .about-us-content {
+        width: 100%;
+        padding: 40px;
+    }
+     .about-us-image-container{
+        width: 30%;
+        padding: 40px;
+    }
+    img.collage-image.bottom-layer {
+    height:500px!important; 
+    }
+    img.collage-image.top-layer {
+    position:absolute;
+    left:230px;
+    top:350px
+    }
+   
+    .satisfied-clients-box {
+        width:250px;
+    position:absolute;
+    left:300px;
+    bottom:200px;
+        transform: translateX(-50%);
+    }
+    .logo-container {
+    width:200px;
+    position:absolute;
+    top:1526px;
+    left:410px;
+    z-index: 100;
+    
+     }
+     .text-content {
+    margin-top:80px;
+      }
+      .services-list1 {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+     }
+      .service-item1 {
+    width:200px
+}
+.service-item2 img{
+    width:200px!important;
+     height:150px!important;
+   
+}
+.service-item2 p{
+     margin-right: 220px;
+}
+.service-item2 {
+    margin-left: -80px;
+}
+  
+    /* === Services Section Styles === */
+    .top-services-section {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .service-card {
+        width: 45%;
+    }
+    
+    /* === Under Service Row Styles === */
+    .content-row-wrapper {
+        padding: 20px 40px;
+        gap: 20px;
+    }
+
+    /* === Projects Section Styles === */
+    .card {
+        min-width: calc(50% - 10px);
+    }
+    
+    /* === Testimonials Section Styles === */
+    .testimonial-card {
+        flex: 0 0 45%;
+    }
+    
+    .card-content {
+        padding-left: 20px;
+    }
+
+    .card-header-circle {
+        left: 10px;
+    }
+    
+    .client-info {
+        left: 80px;
+    }
+   
+
+    .header {
+        display:flex;
+        flex-direction:row
+    }      
+        
+  
+
+   .expert-badge {
+        margin-top: -99px;
+    }
+
+    .main-circle {   
+        border: 4px solid #1877F2;
+        border-radius: 50%;
+        position: absolute;
+        background: linear-gradient(135deg, #dbeafe, #bfdbfe);
+        width: 418px;
+        height: 416px;
+        top: 30px;
+        left: 32px;
+    }
+      
+
+    .about-content-left {
+        padding-right: 0;
+        margin-bottom: 40px;
+        text-align: center;
+    }
+
+    .about-title {
+        font-size: 2.5em; /* Adjust for smaller screens */
+        justify-content: center; /* Center align 'O' and text */
+        gap: 5px; /* Adjust gap for smaller screens */
+    }
+    
+    .about-large-o {
+        font-size: 280px; /* Smaller 'O' for tablets */
+        transform: translateY(5px);
+    }
+
+    .about-buttons {
+        justify-content: center;
+    }
+
+    .about-image-wrapper {
+        width: 350px;
+        height: 350px;
+    }
+     .about-image-wrapper::before,
+     .about-image-wrapper::after,
+     .about-image-wrapper .about-image-dot-left {
+        width: 12px;
+        height: 12px;
+        top: -12px;
+        bottom: -12px;
+        left: -12px;
+    }
+
+    .about-bottom-text {
+        position: static; /* Remove absolute positioning */
+        margin-top: 60px; /* Add space from content above */
+        text-align: center;
+        font-size: 1.8em;
+        right: auto; /* Reset right property */
+    }
+    .about-title {
+        font-size: 2em;
+        padding-top: 70px;
+    }
+    
+    
+
+    .about-description {
+        font-size: 1em;
+    }
+
+    .about-btn {
+        padding: 10px 20px;
+        font-size: 0.9em;
+    }
+
+    .about-image-wrapper {
+        width: 300px;
+        height: 300px;
+    }
+    .purpose-cards {
+        gap: 20px;
+    }
+
+    .about-card {
+        width: calc(50% - 20px);
+    }
+     .purpose-section {
+        padding: 60px 20px;
+    }
+
+    .purpose-heading {
+        font-size: 2em;
+        margin-bottom: 30px;
+        text-align: left;
+        width: 100%;
+    }
+
+    .purpose-cards {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .about-card {
+        width: 100%;
+        max-width: 400px;
+    }
+    .counter-container {
+        display:grid !important;
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+     .counter-box {
+        width: 40%;
+    }
+    .counter-section {
+        padding: 80px 10px;
+    }
+    .counter-box {
+        width: 100%;
+        margin-bottom: 40px;
+    }
+    .about-testimonial-section {
+        flex-direction: column;
+    }
+    
+    .about-hero-content h1 {
+        font-size: 2em;
+    }
+    .service-content-container {
+        flex-direction:column-reverse;
+        text-align: center;
+    }
+.service-right-text {
+    position: absolute;
+    bottom: 12px;
+    width: 35%;
+    text-align: right;
+    left: 468px;
+}
+    .service-left-content,
+    .service-right-content {
+        padding: 0;
+        max-width: 100%;
+        margin-bottom: 40px;
+    }
+            
+    .service-heading {
+        justify-content: center;
+    }
+
+    .service-right-content {
+        text-align: center;
+        align-items: center;
+    }
+
+    .service-right-text {
+        padding-left: 0;
+    }
+     .process-container {
+                flex-wrap: wrap;
+                margin-top: 50px;
+            }
+            .process-step {
+                width: 45%;
+                margin: 20px 2.5%;
+                height: auto;
+            }
+            .process-step .circle {
+                position: static;
+                margin-bottom: 20px;
+            }
+            .process-step:nth-child(even) .circle,
+            .process-step:nth-child(odd) .circle {
+                top: auto;
+                bottom: auto;
+            }
+              .process-heading h2 {
+                font-size: 2em;
+            }
+            .process-step {
+                width: 90%;
+            }
+              .client-section {
+                right: auto;
+                left: 50%;
+                transform: translateX(-50%);
+                bottom: -150px;
+            }
+             .portfolio-hero-section {
+                padding: 90px 0 100px 0;
+                min-height: auto;
+            }
+            .portfolio-content-wrapper {
+                flex-direction: column;
+                align-items: center;
+                gap: 30px;
+                text-align: center;
+            }
+
+            .left-content {
+                align-items: center;
+                min-width: unset;
+                max-width: 90%;
+            }
+
+            .heading-group {
+                
+                align-items: center;
+                text-align: center;
+                margin-bottom: 10px;
+            }
+            .large-o-container {
+                margin: 0 0 15px 0;
+            }
+
+             .main-text-block h3 {
+                font-size: 2.2em;
+            }
+            .main-text-block h2{
+
+                font-size: 2.2em;
+                color: #007bff;
+            }
+            
+            .schedule-btn1 {
+                width: 80%;
+                width: fit-content
+            }
+
+            .right-image-content {
+                min-width: unset;
+                max-width: 90%;
+                padding-top: 0;
+            }
+.portfolio-content-wrapper {
+    flex-direction:column-reverse;
+    padding: 130px 0 0 0;
+}
+            .client-section {
+                position: relative;
+                bottom: auto;
+                right: auto;
+                left: auto;
+                transform: none;
+                margin-top: 30px;
+                max-width: 90%;
+            }
+             .what-we-do-section {
+                right: auto; /* Remove right positioning */
+                left: 50%; /* Center it */
+                transform: translateX(-50%); /* Adjust for centering */
+                bottom: -150px; /* Adjust if needed */
+            }
+              .team-hero-section {
+                padding: 50px 0 250px 0; /* More padding at bottom for stacked content */
+                min-height: auto;
+            }
+            .team-content-wrapper {
+                flex-direction: column;
+                align-items: center;
+                gap: 30px;
+                text-align: center;
+            }
+
+            .left-content {
+                align-items: center;
+                min-width: unset;
+                max-width: 90%;
+            }
+
+            .heading-group {
+               
+                align-items: center;
+                text-align: center;
+                margin-bottom: 10px;
+            }
+            .client-section {
+display:none;
+}
+            .large-m {
+                font-size: 6em;
+                margin-right: 0;
+                margin-bottom: 15px;
+            }
+
+            .main-text-block h2 {
+                font-size: 2em;
+            }
+
+            .tagline {
+                font-size: 0.9em;
+                max-width: 90%;
+            }
+            .schedule-btn {
+                width: 80%;
+                width: fit-content;
+            }
+
+            .right-image-content {
+                min-width: unset;
+                max-width: 90%;
+                padding-top: 0;
+            }
+            
+            .team-images {
+                flex-direction: column; /* Stack images vertically on small screens */
+                gap: 10px;
+            }
+            .team-images img {
+                max-width: 80%; /* Make images wider on small screens */
+            }
+
+            .what-we-do-section {
+                position: relative;
+                bottom: auto;
+                right: auto;
+                left: auto;
+                transform: none;
+                margin-top: 30px;
+                max-width: 90%;
+            }
+            .mobile-app-section {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+
+            .image-container {
+                margin-bottom: 40px;
+            }
+
+            .content-container {
+                max-width: 100%;
+            }
+
+            .top-logo {
+                margin: 0 auto 20px;
+            }
+              .home-slider-card {
+                min-width: calc(50% - 20px);
+                max-width: calc(50% - 20px);
+            }
+             .home-slider-card {
+                min-width: 100%;
+                max-width: 100%;
+            }
+             .steps {
+                display: flex;
+              
+              align-items: center;
+            }
+            :is(.arrow-1, .arrow-2, .arrow-3, .arrow-4, .arrow-5) {
+    display: none;
+}
+
+            .step {
+              width: 80%;
+              height: :80px;
+              margin: 40px 0;
+            }
+            .arrow1 {
+              display: none;
+            }
+            /* 1. Hamburger Icon ko dikhayen */
+    .hamburger {
+        display: block;
+        /* ... baqi styles ... */
+    }
+
+    /* 2. Menu ko chhipayen aur set karen */
+    .nav-menu {
+        /* Default mein menu screen se bahar chhipa rahega */
+        position: absolute; /* Header ke andar positioning ke liye */
+        top: 100%; /* Header ke bilkul neeche aayega */
+        left: -100%; /* Left side se pura chhipa hua */
+        width: 100%; /* Puri chaurai */
+        flex-direction: column; /* Items ko upar neeche lane ke liye */
+        background-color: #fff; /* Menu ka background rang (jaisa aap chahen) */
+        transition: 0.3s; /* Smooth animation ke liye */
+        padding: 20px 0; /* Padding */
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1); /* Halka sa shadow (optional) */
+    }
+    
+    /* 3. Jab .active class lage to menu ko dikhayen */
+    .nav-menu.active {
+        left: 0; /* Left side se 0 par aayega, yani screen par dikh jayega */
+    }
+
+ 
+    .btn1{
+    display:none
+    }
+    .nav-menu.active {
+    text-align:center
+    }
+
+    /* 1. Header aur Nav Menu ka layout theek karna */
+    .header-content {
+        padding: 0 20px; /* Sides se thodi jagah (padding) kam karein */
+    }
+
+    /* 2. Hero Section: Fixed Positioning ko hatana (jo chaurai ko bigaad raha tha) */
+
+    .xpert-text, 
+    .main-heading {
+        position: static; /* Fixed/absolute positioning ko hataya */
+        left: auto; /* Left property ko ignore kiya */
+        text-align: center; /* Text ko center mein laya */
+        margin: 0 auto; /* Block element ko center kiya */
+        width: 90%; /* Puri chaurai control ki */
+    }
+    
+    
+
+    /* 3. Layouts ko 1-Column banana */
+    
+    /* Team Section Grid */
+    .team-grid {
+        grid-template-columns: repeat(1, 1fr); /* 1 column kiya */
+        gap: 30px;
+    }
+    
+    /* Project Cards ko 1-Column banana */
+    .card {
+        min-width: 100%; /* 768px par puri chaurai (1 column) */
+        margin-bottom: 30px;
+    }
+    
+    /* About Us Section ko seedha (stack) karna */
+    .about-us-section {
+        flex-direction: column;
+    }
+    .about-image {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .about-content {
+        width: 100%;
+    }
+    
+    /* Footer columns ko bhi 1-Column karna */
+    
+    .footer-columns {
+        flex-direction: column;
+        
+    }
+    .footer-column {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+    /* Header */
+    .header {
+        padding: 15px 20px;
+        flex-direction: row;
+    }
+    .nav-menu {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        background: #fff;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        padding: 20px 0;
+        z-index: 999;
+        text-align: center;
+    }
+    .nav-menu.active {
+        display: flex;
+    }
+    .nav-item {
+        margin: 10px 0;
+    }
+    .hamburger {
+        display: block;
+    }
+   
+
+    /* Hero Section */
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 100px 15px 0 15px;
+    }
+    .hero-content {
+        margin-bottom: 40px;
+         margin-left: 60px;
+        margin-right: 40px;
+    }
+    .xpert-text, .main-heading {
+        position: static;
+        left: auto;
+        text-align: center;
+        margin: 0 auto;
+        width: 90%;
+        
+    }
+    
+    .xpert-text, .main-heading {
+        font-size: 40px;
+    }
+    .description {
+        font-size: 16px;
+    }
+    .cta-buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+    
+    .floating-icon {
+        display: none;
+    }
+
+    /* About Us Section */
+    .about-us-section {
+        flex-direction: column;
+        margin: 30px auto;
+    }
+    .about-us-image-container{
+        width: 65% !important;
+        padding: 20px;
+    }
+    .about-us-content {
+        width: 100%;
+        padding: 20px;
+    }
+    .top-layer, .bottom-layer {
+        position: static;
+        width: 100%;
+        height: auto;
+        box-shadow: none;
+        margin-bottom: 20px;
+    }
+   
+    .satisfied-clients-box {
+    width:250px;
+    position:absolute;
+    left:300px;
+    bottom:200px
+    }
+    .services-list1 {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    /* Services Section */
+    .top-services-section {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 20px;
+    }
+    .service-card {
+        width: 100%;
+    }
+    .header-content h2 {
+        font-size: 2em;
+    }
+    .mySwiper {
+        width: 100%;
+        padding: 20px;
+    }
+
+    /* Under Service Row */
+    .content-row-wrapper {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+        width: 100%;
+        padding: 20px;
+    }
+    .image-circle-wrapper {
+        margin-bottom: 20px;
+    }
+    .text-and-list-content {
+        padding-left: 0;
+    }
+    .text-and-list-content h1 {
+        font-size: 1.8em;
+    }
+    .text-and-list-content ul {
+        text-align: left;
+    }
+
+    /* Projects Section */
+    .projects-header-wrapper {
+        padding: 20px;
+    }
+    .projects-title h2 {
+        font-size: 30px;
+    }
+    .card {
+        min-width: 100%;
+        margin-bottom: 30px;
+    }
+
+    /* Testimonials Section */
+    .testimonials-section {
+        padding: 50px 20px;
+    }
+    .testimonials-header h2 {
+        font-size: 30px;
+    }
+    .testimonial-card {
+        flex: 0 0 100%;
+    }
+    .card-content {
+        padding: 20px;
+        padding-left: 20px;
+    }
+    .card-header-circle {
+        top: -10px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 150px;
+        height: 60px;
+        border-radius: 30px 30px 0 0;
+    }
+    .client-image {
+        width: 60px;
+        height: 60px;
+    }
+    .client-info {
+        top: -45px;
+        left: 50%;
+        transform: translateX(-50%);
+        text-align: center;
+    }
+    .main-container {
+        display: grid;
+        place-items: center;
+    }
+    .contact-item.contact-item1 {
+        left: 0px;
+        top: 240px;
+    }
+    .newsletter-section {
+        margin-top: 40px;
+    }
+
+    /* Team Section */
+    .team-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    /* Contact Section */
+    .contact-section {
+        flex-direction: column;
+        padding: 0;
+    }
+    
+    
+    .contact-left {
+        border-top-left-radius: 15px;
+        border-top-right-radius: 15px;
+        border-bottom-left-radius: 0;
+    }
+    form .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+    form input {
+        margin-bottom: 1rem;
+    }
+
+    /* Footer */
+    .footer-columns {
+        flex-direction: column;
+    }
+    .footer-column {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+
+    /* Mobile App Section */
+    
+    .image-container1, .main-image {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+    .content-container {
+        max-width: 100%;
+    }
+    .top-logo {
+        margin: 0 auto 20px;
+    }
+    .header {
+        padding: 7px 30px;
+        width: 100%;
+    }
+    .logo img{
+        width: 30% !important;
+    }
+    .nav-menu {
+        gap: 20px;
+    }
+    .schedule-btn {
+        padding: 10px 20px;
+        width: fit-content;
+    }
+    .hero {
+        flex-direction: row;
+        padding: 32px 0px 115px 50px;
+        text-align: center;
+        overflow-x: hidden;
+    }
+ .xpert-text, .main-heading {
+        position: static;
+        left: auto;
+    }
+    .xpert-text, .main-heading {
+        font-size: 40px;
+    }
+   
+    
+    .about-us-section {
+        flex-direction: column;
+    }
+    .about-us-image-container, .about-us-content {
+        width: 100%;
+        padding: 40px;
+    }
+    .satisfied-clients-box {
+        bottom: 25%;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    .top-services-section {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .service-card {
+        width: 45%;
+    }
+    .content-row-wrapper {
+        padding: 20px 40px;
+        gap: 20px;
+    }
+    .card {
+        min-width: calc(50% - 10px);
+    }
+    .testimonial-card {
+        flex: 0 0 45%;
+    }
+    .card-content {
+        padding-left: 20px;
+    }
+    .card-header-circle {
+        left: 10px;
+    }
+    .client-info {
+        left: 80px;
+    }
+    .header {
+        display: flex;
+        flex-direction: row;
+    }
+    .main-circle {
+        border: 4px solid #1877F2;
+        border-radius: 50%;
+        position: absolute;
+        background: linear-gradient(135deg, #dbeafe, #bfdbfe);
+    }
+     .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .about-content-left {
+        padding-right: 0;
+        margin-bottom: 40px;
+        text-align: center;
+    }
+    .about-title {
+        font-size: 2.5em;
+        justify-content: center;
+        gap: 5px;
+    }
+    
+    .about-buttons {
+        justify-content: center;
+    }
+    .about-image-wrapper {
+        width: 350px;
+        height: 350px;
+    }
+    .about-bottom-text {
+        position: static;
+        margin-top: 60px;
+        text-align: center;
+        font-size: 1.8em;
+        right: auto;
+    }
+     .about-title {
+        font-size: 2em;
+        gap:33px
+    }
+    
+    .about-description {
+        font-size: 1em;
+    }
+    .about-btn {
+        padding: 10px 20px;
+        font-size: 0.9em;
+    }
+    .about-image-wrapper {
+        width: 300px;
+        height: 300px;
+    }
+
+}
+  /* ===================================Mobile Styles=============================================== ========================*/
+
+@media (min-width: 360px) and (max-width: 740px)
+{
+
+.home-service-card {
+    position: relative;
+    display: flex;
+    align-items: center;
+    background: #fff;
+    border-radius: 12px;
+    /* box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); */
+    /* padding: 0px; */
+    overflow: hidden;
+    transition: color 0.4s ease;
+    z-index: 1;
+    /* height: 240px; */
+}
+.home-service-card img {
+    width: 65px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 15px;
+    transition: all 0.4s ease;
+    position: relative;
+    z-index: 2;
+}
+.home-service-content h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: bold;
+    color: #000000;
+    transition: color 0.4s ease;
+}
+    .text-content {
+        padding-left: 81px;
+        padding-right: 51px;
+}
+   .text-content1 {
+        padding-left: 0px;
+        padding-right: 0px;
+    }
+
+    .team-section {
+    
+    background: #fff;
+    text-align: center;
+}
+        .about-image-right {
+    margin-bottom:30px
+}
+             .card {
+                min-width: calc(100% - 0px);
+           
+            }
+            body{
+                width:100%;
+            }
+              .team-grid {
+    grid-template-columns: 1fr;
+  }
+    
+    
+    /* === Nav Bar (Header) Styles === */
+    .large-e {
+    font-weight: 700;
+    color: #1877F2;
+    line-height: 1;
+    /* margin-right: -10px; */
+    font-size: 196PX;
+    position: relative;
+    top: 68px;
+    left: -112px;
+}
+    .header {
+        padding: 15px 20px;
+        display: flex;
+        flex-direction: row;
+       
+       
+    }
+
+    .nav-menu {
+        /* Initially hidden */
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        position: absolute;
+        top: 75px; /* Adjust based on header height */
+        left: 0;
+        background: #fff;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        padding: 20px 0;
+        z-index: 999;
+        text-align: center;
+    }
+    
+    .nav-menu.active {
+        display: flex; /* Show menu when active */
+    }
+
+    .nav-item {
+        margin: 10px 0;
+    }
+
+    .hamburger {
+        display: block; /* Show hamburger button on mobile */
+    }
+
+    .schedule-btn2 {
+        display: none; /* Hide schedule button in mobile menu */
+    }
+    
+    /* === Hero Section Styles === */
+    .hero {
+         flex-direction: column-reverse;
+        text-align: center;
+        padding: 100px 15px 0 15px;
+    }
+    
+    .hero-content {
+        margin-bottom: 40px;
+       
+    }
+
+    
+
+    .xpert-text, .main-heading {
+        left: 0; /* Remove relative positioning offset */
+        font-size: 40px;
+        text-align: center;
+    }
+    
+    .description {
+        font-size: 16px;
+    }
+
+    .cta-buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    
+   
+
+    .floating-icon {
+        width: 40px;
+        height: 40px;
+    }
+    
+    /* === About Us Section Styles === */
+    .about-us-section {
+        flex-direction: column;
+        margin: 30px auto;
+    }
+
+    .about-us-image-container, .about-us-content {
+        width: 100%;
+        padding: 20px;
+    }
+    
+    .top-layer, .bottom-layer {
+        position: static;
+        width: 100%;
+        height: auto;
+        box-shadow: none;
+        margin-bottom: 20px;
+    }
+
+    .satisfied-clients-box {
+        position: static;
+        transform: none;
+        width: 100%;
+        margin-top: 20px;
+    }
+    
+    .services-list1 {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    /* === Services Sections Styles === */
+    
+    #swiper-wrapper-bb51939f21d28a31 {
+    display:grid;
+    gap:20px;
+    padding:20px
+}
+.swiper-wrapper1 {
+    display:grid;
+    grid-template-columns:1fr ;
+}
+
+.service-item {
+    width: 302%;
+    padding: 0px;
+}
+    .top-services-section {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 20px;
+    }
+    
+    .service-card {
+        width: 100%;
+    }
+    
+    .header-content h2 {
+        font-size: 2em;
+    }
+    
+    .mySwiper {
+        .mySwiper {
+        width: 325%;
+        padding: 20px;
+    }
+    }
+
+    /* === Under Service Row Styles === */
+    .content-row-wrapper {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+        width: 100%;
+        padding: 20px;
+    }
+    
+    .image-circle-wrapper {
+        margin-bottom: 20px;
+    }
+
+    .text-and-list-content {
+        padding-left: 0;
+    }
+    
+    .text-and-list-content h1 {
+        font-size: 1.8em;
+    }
+    
+    .text-and-list-content ul {
+        text-align: left;
+    }
+    
+    /* === Projects Section Styles === */
+    .projects-header-wrapper {
+        padding: 20px;
+    }
+    
+    .projects-title h2 {
+        font-size: 30px;
+    }
+
+    .card {
+        min-width: 100%;
+    }
+    
+    /* === Testimonials Section Styles === */
+    .testimonials-section {
+        padding: 50px 20px;
+    }
+    
+    .testimonials-header h2 {
+        font-size: 30px;
+    }
+    
+    .testimonial-card {
+        flex: 0 0 100%;
+    }
+    
+    .card-content {
+        padding: 20px;
+        padding-left: 20px;
+    }
+
+    .card-header-circle {
+        top: -10px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 150px;
+        height: 60px;
+        border-radius: 30px 30px 0 0;
+    }
+    
+    .client-image {
+        width: 60px;
+        height: 60px;
+    }
+
+    .client-info {
+        top: -45px;
+        left: 50%;
+        transform: translateX(-50%);
+        text-align: center;
+    }
+    .main-container {
+        display: grid;
+        place-items: center;
+    }
+    .contact-item.contact-item1 {
+        left: 0px;
+        top: 240px;
+    }
+    .newsletter-section {
+        margin-top: 40px;
+    }
+     .about-hero-section {
+        padding: 40px 0;
+    }
+
+    .about-title {
+        font-size: 1.8em;
+    }
+    
+    .about-large-o {
+        font-size: 100px; /* Smallest 'O' for very small screens */
+        transform: translateY(0);
+    }
+
+    .about-description {
+        font-size: 0.9em;
+    }
+
+    .about-buttons {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+
+    .about-btn {
+        width: 80%; /* Make buttons take more width on small screens */
+        justify-content: center; /* Center text within buttons */
+    }
+
+    .about-image-wrapper {
+        width: 250px;
+        height: 250px;
+    }
+
+    .about-bottom-text {
+        font-size: 1.5em;
+        padding: 0 20px; /* Add padding to prevent text from touching edges */
+    }
+     .large-h {
+                font-size: 5em;
+            }
+            .heading-text h2 {
+                font-size: 1.5em;
+            }
+            .left-content p {
+                font-size: 1em;
+            }
+            .btn {
+                padding: 10px 20px;
+            }
+            .bottom-text-section h3 {
+                font-size: 1.8em;
+            }
+              .team-grid {
+        grid-template-columns: 1fr;
+    }
+     .card {
+        min-width: 100%;
+    }
+    body {
+        width: 100%;
+    }
+     .about-hero-section {
+        padding: 40px 0;
+    }
+    .about-title {
+        font-size: 1.8em;
+    }
+    .about-large-o {
+        font-size: 100px;
+        transform: translateY(0);
+    }
+    .about-description {
+        font-size: 0.9em;
+    }
+    .about-buttons {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+    .about-btn {
+        width: 80%;
+        justify-content: center;
+    }
+    .about-image-wrapper {
+        width: 250px;
+        height: 250px;
+    }
+    .about-bottom-text {
+        font-size: 1.5em;
+        padding: 0 20px;
+    }
+
+    .home-service-card{
+
+    position: relative;
+    
+    align-items: center;
+    background: #fff;
+    border-radius: 12px;
+    /* box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); */
+    /* padding: 20px; */
+    overflow: hidden;
+    transition: color 0.4s ease;
+    z-index: 1;
+    height: 240px;
+    width: 100%;
+}
+
+.mobile-app-section {
+   display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 100px 40px;
+    font-family: Arial, sans-serif;
+   
+}
+.image-container1 {
+    position: relative;
+   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logo-container1 {
+    margin-bottom: 30px;
+    display: none;
+}
+.logo-container {
+    position: relative;
+    right: 230px;
+    top: 115px;
+    display: none;
+}
+
+
+.contact-section {
+    display: grid;
+    background-color: #fff;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 1200px;
+    padding: 100px 0;
+}
+.schedule-btn2{
+    display:none !important;
+}
+.contact-left, .contact-right {
+        padding: 2rem 20px;
+        border-radius: 0;
+    }
+    .main-image {
+    width: 323px;
+     height: auto; 
+    
+    z-index: 3;
+}
+.gap-4 {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr; 
+    gap: 5px !important;
+}
+.px-4 {
+    padding-left: 0rem !important; 
+    padding-right: 0rem !important;
+}
+.text-3xl.sm\:text-4xl.font-bold.mb-8 {
+    padding-left:30px
+}
+.text-xl {
+    padding-left:30px
+}
+
+
+/*========================================about page======================== ============================*/
+
+        .about-container{
+            flex-direction: column-reverse;
+        }
+.about-title {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    }
+    
+.about-title {
+    font-size: 24px;
+     
+}
+.about-large-o {
+    font-size: 164px !important;
+   
+}
+.about-container{
+    flex-direction: column-reverse;
+}
+.about-title {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    margin-top: 10px;
+    }
+
+    /*========================================================srvice====================================*/
+    .service-content-container {
+    display:grid;
+
+}
+.service-right-text {
+    position: absolute;
+    bottom: -22px;
+    width: 68%;
+    text-align: right;
+}
+.service-heading-text {
+    display: flex;
+    flex-direction: column;
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1.2;
+    color: #2C3E5E;
+}
+.service-heading .large-p {
+    font-size: 150px;
+    font-weight: 700;
+    color: #3399ff;
+    line-height: 0.8;
+    margin-right: -1px;
+}
+
+.service-content-container {
+    display: grid;
+    /* 2 rows define karen, yaani 1. item-2 aur 2. item-1 */
+    grid-template-rows: auto auto; 
+}
+
+.service-right-content {
+   
+    padding-left: 0px; 
+}
+
+.service-right-content {
+    /* Item 2 ko pehli row mein set kar dein */
+    grid-row: 1;
+}
+ /* Arrow positions */
+    .arrow-1 {
+   
+    display: none;
+}
+
+   .arrow-2 {
+   
+       display:none
+   
+}
+
+    .arrow-3 {
+    
+        display:none
+
+}
+ .arrow-4 {
+   
+     display:none
+   
+}
+.step:nth-child(2), .step:nth-child(4) {
+     margin-top: 0px; 
+}
+.steps {
+    display:grid;
+    gap:50px;
+    padding: 23px 0 88px 0;
+}
+
+/*========================================portfolio page ============================*/
+.large-o {
+    font-size: 168px;
+    font-weight: bold;
+    color: #007bff;
+    line-height: .8;
+}
+.main-text-block h3 {
+    font-size: 30px;
+    font-weight: bold;
+    color: #333;
+    line-height: 1.1;
+    margin: 0;
+}
+.main-text-block h2 {
+    font-size: 30px;
+    font-weight: bold;
+    color: #007bff;
+    line-height: 1.1;
+    margin: 0;
+}
+.left-content p {
+        font-size: 25px;
+    }
+.portfolio-hero-section {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    background: linear-gradient(to right, #e0f7fa, #d0f7f0);
+    padding: 153px 0 416px 0px;
+    position: relative;
+    overflow: hidden;
+    min-height: 700px;
+
+}
+.portfolio-content-wrapper{
+    flex-direction: column-reverse;
+    gap: 81px;
+}
+.client-section {
+    background-color: white;
+    border-radius: 10px;
+    padding: 50px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    max-width: 328px;
+    text-align: left;
+    position: absolute;
+    bottom: -330px;
+    right: 0;
+    z-index: 39;
+}
+.work-image {
+    max-width: 85%;
+    height: auto;
+}
+/*========================================contact us page ============================*/
+.heading-text h2 span {
+    color: #007bff;
+    font-size: 36px !important;
+}
+.large-h {
+        font-size: 150px;
+    }
+    .content-wrapper {
+    flex-direction: column-reverse !important;
+    text-align: center;
+    gap: 30px;
+    padding-left: 0 !important;
+}
+.content-wrapper {
+    display: flex;
+     
+    padding-left: 0px; 
+}
+.left-content p {
+        font-size: 23px;
+    }
+    .contact-hero-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to right, #e0f7fa, #b2ebf2);
+    padding: 200px 0px;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+    }
+
+    
+
+
+    /*========desktp============*/
+
+    .schedule-btn2 {
+    background: #1877F2;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;          /* inline-flex = no vertical jump */
+    align-items: center;
+    gap: 8px;
+    transition: background 0.3s ease;
+    position: relative;
+}
+
+/* Dot ke liye space fix kar do */
+.schedule-btn2::before {
+    content: '';
+    width: 6px;
+    height: 6px;
+    background: white;
+    border-radius: 50%;
+    display: inline-block;
+    transition: opacity 0.3s ease;
+}
+
+/* Arrow hidden by default */
+.schedule-btn2 .arrow {
+    font-size: 18px;
+    color: #fff;
+    display: inline-block;
+    opacity: 0;
+    transform: translateX(-8px);
+    transition: all 0.3s ease;
+}
+
+/* Hover states */
+.schedule-btn2:hover {
+    background: #1877F2; /* stable color, no padding change */
+}
+
+.schedule-btn2:hover::before {
+    opacity: 0;
+}
+
+.schedule-btn2:hover .arrow {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* All buttons hover effect same as header button */
+
+.schedule-btn2 {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+
+.schedule-btn2:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 16px rgba(59, 130, 246, 0.15);
+}
+.action-button-wrapper {
+    display: inline-block; /* keeps it inline if needed */
+}
+
+
+
+.arrow {
+    opacity: 0;
+    transform: translateX(-8px); /* start slightly to the left */
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
