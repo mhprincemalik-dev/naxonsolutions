@@ -1218,7 +1218,38 @@ display:none;
 
 @media (min-width: 360px) and (max-width: 740px)
 {
+    .service-right-image img {
+    max-width: 100%;
+    height: auto;
+    
+    margin-bottom: 53px;
+}
+.collage-image.bottom-layer {
+    position:absolute;
+    top: 31px;
+        width: 93%;
+        left: 30px;
+    
+}
+.collage-image.bottom-layer1 {
+        position: absolute;
+        top: 174px;
+        width: 93%;
+        left: 39px;
+    }
+.collage-image.top-layer {
+       position:absolute;
+    left:-20px;
+     width:80%;
+ top:282px;
+ z-index: 30;
 
+    
+}
+.about-us-content {
+        width: 100%;
+        padding: 0px;
+    }
 .home-service-card {
     position: relative;
     display: flex;
@@ -1258,7 +1289,7 @@ display:none;
         padding-right: 0px;
     }
 
-    .team-section {
+    #team-section {
     
     background: #fff;
     text-align: center;
@@ -1386,10 +1417,7 @@ display:none;
     }
 
     .satisfied-clients-box {
-        position: static;
-        transform: none;
-        width: 100%;
-        margin-top: 20px;
+       display: none;
     }
     
     .services-list1 {
@@ -1699,7 +1727,13 @@ display:none;
 
         .about-container{
             flex-direction: column-reverse;
+            padding: 157px 20px 140px 20px;
         }
+            .about-bottom-text {
+        font-size: 1.5em;
+        padding: 66px 0px;
+        margin-left: -56px;
+    }
 .about-title {
     display:grid;
     grid-template-columns:1fr 1fr;
@@ -1736,10 +1770,11 @@ display:none;
 .service-heading-text {
     display: flex;
     flex-direction: column;
-    font-size: 32px;
+    font-size: 29px;
     font-weight: 800;
     line-height: 1.2;
     color: #2C3E5E;
+    
 }
 .service-heading .large-p {
     font-size: 150px;
@@ -1794,7 +1829,16 @@ display:none;
     gap:50px;
     padding: 23px 0 88px 0;
 }
-
+.left-content {
+    flex: 1;
+    min-width: 380px;
+    max-width: 550px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    z-index: 2;
+    padding: 20px 30px;
+}
 /*========================================portfolio page ============================*/
 .large-o {
     font-size: 168px;
@@ -1860,7 +1904,8 @@ display:none;
     }
     .content-wrapper {
     flex-direction: column-reverse !important;
-    text-align: center;
+    width: 100%;
+    
     gap: 30px;
     padding-left: 0 !important;
 }
@@ -1881,6 +1926,13 @@ display:none;
     width: 100%;
     position: relative;
     overflow: hidden;
+}
+.right-image img {
+    height: 312px;
+    width: 299px;
+    border-radius: 50%;
+    border: 5px solid #007bff;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
 }
     }
 

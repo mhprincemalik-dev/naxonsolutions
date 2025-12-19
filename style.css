@@ -9,7 +9,7 @@
        overflow-x: hidden;
        font-family: "Lora", serif;
         min-height: 100vh;
-
+ font-family: 'Sora', sans-serif;
 
  }
             h1, h2, h3, h4, h5, h6, a, li, u, b, strong, span, label, button {
@@ -26,6 +26,9 @@ p{
 font-family: "Lato", sans-serif;
 
 
+}
+.schedule-btn2.btn1 {
+  text-decoration: none !important;
 }
 
         /* Header Styles */
@@ -291,7 +294,7 @@ button.subs {
             margin-right: -10px;
             font-size:235PX;
            position:relative;
-    top:210px;
+    top:204px;
         }
 
         .xpert-text {
@@ -301,6 +304,7 @@ button.subs {
             line-height: 1;
              position:relative;
             left:145PX;
+            top: -8px;
         }
 
         .main-heading {
@@ -1413,20 +1417,20 @@ p.sub-heading {
     border-radius:40px  40px 40px 40px
 }
 /* Section Base */
-.team-section {
+#team-section {
   padding: 60px 20px;
   background: #fff;
   text-align: center;
 }
 
-.section-header h2 {
+#section-header h2 {
   font-size: 35px;
   margin-bottom: 10px;
   color: #000000;
     font-weight: 700;
 }
 
-.section-header p {
+#section-header p {
   max-width: 600px;
   margin: 0 auto 40px;
   color: #555;
@@ -1439,145 +1443,138 @@ p.sub-heading {
   gap: 25px;
 }
 
-/* Team Card */
+//* =========================
+   TEAM GRID (EQUAL SIZE)
+========================= */
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* =========================
+   TEAM CARD
+========================= */
 .team-card {
   position: relative;
-  background: #fafafa;
-  border-radius: 12px;
+  height: 420px;
   overflow: hidden;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-  transition: transform 0.3s ease;
+  border-radius: 12px;
+  cursor: pointer;
 }
 
-.team-card:hover {
-  transform: translateY(-10px);
-}
-
-/* Image */
+/* =========================
+   IMAGE WRAPPER
+========================= */
 .team-image {
   position: relative;
+  width: 100%;
+  height: 100%;
   overflow: hidden;
 }
 
+/* =========================
+   IMAGE
+========================= */
 .team-image img {
   width: 100%;
-  display: block;
-  border-bottom: 3px solid #1877F2;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
 }
 
-/* Social Icons */
+.team-card:hover .team-image img {
+  transform: scale(1.1);
+}
+
+/* =========================
+   OVERLAY (BOTTOM TO TOP)
+========================= */
+.team-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  transform: translateY(100%);
+  transition: transform 0.5s ease-in-out;
+}
+
+.team-card:hover .team-image::after {
+  transform: translateY(0);
+}
+
+/* =========================
+   SOCIAL ICONS (RIGHT SIDE)
+========================= */
 .social-icons {
   position: absolute;
   top: 50%;
-  right: -60px;
+  right: -70px;
   transform: translateY(-50%);
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 12px;
+  z-index: 3;
   transition: right 0.4s ease;
 }
 
 .team-card:hover .social-icons {
-  right: 10px;
+  right: 20px;
 }
 
+/* =========================
+   ICON STYLE
+========================= */
 .social-icons a {
-  background: #704214 ;
-  color: #fff;
-  padding: 10px;
+  width: 38px;
+  height: 38px;
+  background: #fff;
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   border-radius: 50%;
-  font-size: 14px;
-  transition: background 0.3s;
+  text-decoration: none;
+  transition: 0.3s;
 }
 
 .social-icons a:hover {
-  background: #2575fc;
+  background: #ff6600;
+  color: #fff;
 }
 
-/* Info */
+/* =========================
+   TEAM INFO (BOTTOM SLIDE)
+========================= */
 .team-info {
-  padding: 15px;
+  position: absolute;
+  bottom: -120px;
+  left: 0;
+  width: 100%;
+  padding: 16px 10px;
+  background: rgba(0, 0, 0, 0.9);
+  color: #fff;
+  text-align: center;
+  z-index: 4;
+  transition: bottom 0.4s ease;
 }
 
+.team-card:hover .team-info {
+  bottom: 0;
+}
+
+/* =========================
+   TEXT STYLE
+========================= */
 .team-info h3 {
-  font-size: 20px;
   margin: 0;
-  color: #333;
+  font-size: 18px;
+  font-weight: 600;
 }
 
 .team-info span {
-  color: #777;
   font-size: 14px;
-}
-
-/* hover on caed */
-.team-card {
-  position: relative;
-  overflow: hidden;
-  border-radius: 12px;
-  background: #fff;
-  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
-  transition: transform 0.4s ease, box-shadow 0.4s ease;
-}
-
-/* image container */
-.team-image {
-  position: relative;
-  display: block;
-  width: 100%;
-  overflow: hidden;
-}
-
-/* image itself */
-.team-image img {
-  width: 100%;
-  display: block;
-  transition: transform 0.6s ease;
-}
-
-/* blue overlay */
-.team-image::before {
-  content: "";
-  position: absolute;
-  top: -100%;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba(24,119,242,0.5);
-  transition: top 0.6s ease;
-  z-index: 1;
-}
-
-/* shine effect */
-.team-image::after {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: -75%;
-  width: 50%;
-  height: 100%;
-  background: linear-gradient(
-    120deg,
-    rgba(255,255,255,0) 0%,
-    rgba(255,255,255,0.6) 50%,
-    rgba(255,255,255,0) 100%
-  );
-  transform: skewX(-25deg);
-  transition: left 0.8s ease;
-  z-index: 2;
-}
-
-/* hover effects (only on image) */
-.team-image:hover img {
-  transform: scale(1.1);
-}
-
-.team-image:hover::before {
-  top: 0;
-}
-
-.team-image:hover::after {
-  left: 120%;
+  opacity: 0.9;
 }
 
 
@@ -1909,7 +1906,7 @@ span{
     align-items: center;
     justify-content: center;
     /* Gradient Background */
-    background: linear-gradient(135deg, #e0f2f7 0%, #d4eaf0 50%, #c1e0e8 100%);
+   
    padding: 97px 0px 0px 0;
     overflow: hidden; /* Ensure gradient waves stay within bounds */
 }
@@ -2784,7 +2781,7 @@ display: flex;
         .contact-hero-section{
     position: relative;
     width: 100%;
-    padding: 40px 20px 265px 20px;
+    padding: 190px 20px 265px 20px;
     overflow: hidden;
     display: flex;
     justify-content: center;
@@ -3832,9 +3829,16 @@ display: flex;
     width:100px;
     height:100px
 }
-.team-section span{
+#team-section span{
     color:#E57A00;
     font-weight:900
+    font-size:40px
+
+}
+#team-section h2{
+    font-size:40px;
+    margin-bottom:20px;
+    font-weight:600
 }
 .swiper-wrapper1 {
     display:grid;
@@ -3842,6 +3846,9 @@ display: flex;
     row-gap:50px;
     column-gap:30px;
    margin: 30px;
+}
+.pera{
+    color: #E57A00;
 }
 /*circle*/
  .how-it-works {
