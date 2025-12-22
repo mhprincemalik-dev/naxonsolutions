@@ -17,7 +17,9 @@
         }
             
             
-
+section {
+    padding:100px 20px;
+}
             
 
 
@@ -2240,9 +2242,9 @@ span{
         }
         
         .counter-plus {
-            font-size: 1.2em;
+            font-size: 48px;
             font-weight: 800;
-            color: #007bff; /* Purple color */
+            color: #E57A00; /* Purple color */
             vertical-align: top;
         }
 
@@ -2264,6 +2266,7 @@ span{
             padding: 80px 20px;
             gap: 50px;
             position: relative;
+            background: linear-gradient(rgba(24, 119, 242, 0.2) 66%, transparent 100%);
         }
 
         .about-testimonial-left {
@@ -3688,8 +3691,8 @@ display: flex;
 
 /* image */
 .home-service-card img {
-  width: 100px;
-  height: 100px;
+  width: 77px;
+    height: 61px;
   border-radius: 50%;
   object-fit: cover;
   margin-right: 15px;
@@ -3778,7 +3781,7 @@ display: flex;
 
 /* image effect */
 .home-service-card:hover img {
-  border: 6px solid #fff;
+  border: 2px solid #fff;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
 }
 

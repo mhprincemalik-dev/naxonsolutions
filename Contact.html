@@ -108,21 +108,27 @@
         </div>
 
         <div class="contact-right">
-            <form id="contactForm">
-                <div class="form-row">
-                    <input type="text" name="name" placeholder="Your Name" required>
-                    <input type="email" name="email" placeholder="Email Address" required>
-                </div>
-                <div class="form-row">
-                    <input type="text" name="phone" placeholder="Phone Number">
-                    <input type="text" name="subject" placeholder="Subject">
-                </div>
-                <textarea name="message" rows="5" placeholder="Write a Message" required></textarea>
-                <button class="schedule-btn">SEND A MESSAGE
-                   <span class="arrow">→</span>
-                </button>
-            </form>
+    <form id="contactForm" action="https://formsubmit.co/mhprincemalik@gmail.com" method="POST">
+        <div class="form-row">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Email Address" required>
         </div>
+        <div class="form-row">
+            <input type="text" name="phone" placeholder="Phone Number">
+            <input type="text" name="subject" placeholder="Subject">
+        </div>
+        <textarea name="message" rows="5" placeholder="Write a Message" required></textarea>
+
+        <!-- Optional: Captcha disable & redirect page -->
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="thankyou.html">
+        <input type="hidden" name="_template" value="table">
+
+        <button class="schedule-btn">SEND A MESSAGE
+           <span class="arrow">→</span>
+        </button>
+    </form>
+</div>
     </div>
 <!--cta section -->
 <div class="ready-develop-row-container">

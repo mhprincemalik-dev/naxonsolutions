@@ -1,248 +1,141 @@
-// JavaScript for counter animation
-        document.addEventListener("DOMContentLoaded", () => {
-            const counters = document.querySelectorAll('.counter-number');
-            const speed = 200; // The lower the number, the faster the counter
+// ============================================================
+// 1. COUNTER ANIMATION (Number counting effect)
+// ============================================================
+document.addEventListener("DOMContentLoaded", () => {
+    const counters = document.querySelectorAll('.counter-number');
+    const speed = 200; 
 
-            const animateCounter = (counter) => {
-                const target = +counter.getAttribute('data-target');
-                const updateCount = () => {
-                    const count = +counter.innerText;
-                    const increment = target / speed;
-                    if (count < target) {
-                        counter.innerText = Math.ceil(count + increment);
-                        setTimeout(updateCount, 1);
-                    } else {
-                        counter.innerText = target;
-                    }
-                };
-                updateCount();
-            };
-
-            counters.forEach(animateCounter);
-        });
-        // Animated text rotation
-        const words = ['MERN STACK', 'zapier', 'N8N AUTOMATION', 'GHL Setup','Web Assets ','A2P Compliance ','Snapshot Deployment','IT Solution', 'Twilio', 'WordPress'];
-        let currentIndex = 0;
-        const animatedText = document.getElementById('animatedText');
-
-        function changeWord() {
-            animatedText.classList.add('fade-out');
-            
-            setTimeout(() => {
-                currentIndex = (currentIndex + 1) % words.length;
-                animatedText.textContent = words[currentIndex];
-                animatedText.classList.remove('fade-out');
-            }, 250);
-        }
-
-        // Start animation
-        setInterval(changeWord, 2500);
-
-        // Header button hover effects
-        const scheduleBtn = document.querySelector('.schedule-btn');
-        
-        scheduleBtn.addEventListener('mouseenter', function() {
-            this.style.transform = 'translateY(-2px)';
-        });
-        
-        scheduleBtn.addEventListener('mouseleave', function() {
-            this.style.transform = 'translateY(0)';
-        });
-
-        // Navigation hover effects
-        const navLinks = document.querySelectorAll('.nav-link');
-        
-        navLinks.forEach(link => {
-            link.addEventListener('mouseenter', function() {
-                if (!this.classList.contains('active')) {
-                    this.style.borderBottom = '2px solid transparent';
-                    this.style.borderImage = 'linear-gradient(90deg, #3b82f6, transparent) 1';
-                }
-            });
-            
-            link.addEventListener('mouseleave', function() {
-                if (!this.classList.contains('active')) {
-                    this.style.borderBottom = 'none';
-                }
-            });
-        });
-        // abut us
-        document.addEventListener("DOMContentLoaded", function() {
-            const counterElement = document.querySelector('.client-count');
-            const finalCount = 6800;
-            const duration = 2000;
-
-            const observer = new IntersectionObserver(entries => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        let startTimestamp = null;
-                        const step = (timestamp) => {
-                            if (!startTimestamp) startTimestamp = timestamp;
-                            const progress = Math.min((timestamp - startTimestamp) / duration, 1);
-                            counterElement.textContent = Math.floor(progress * finalCount) + '+';
-                            if (progress < 1) {
-                                window.requestAnimationFrame(step);
-                            } else {
-                                counterElement.textContent = finalCount + '+';
-                            }
-                        };
-                        window.requestAnimationFrame(step);
-                        observer.unobserve(entry.target);
-                    }
-                });
-            }, { threshold: 0.5 });
-
-            observer.observe(counterElement);
-        });
-        
-        
-        
-        /**header   */
-        // ===== Header Scroll Logic =====
-        let lastScroll = 0;
-        const header = document.querySelector(".header");
-        const hamburger = document.querySelector(".hamburger");
-        const nav = document.querySelector("nav");
-
-        // Scroll event
-        window.addEventListener("scroll", () => {
-          const currentScroll = window.pageYOffset;
-
-          if (currentScroll > lastScroll && currentScroll > 100) {
-            // Down scroll → hide header
-            header.classList.add("hide");
-          } else {
-            // Up scroll → show header
-            header.classList.remove("hide");
-          }
-
-          lastScroll = currentScroll;
-        });
-
-        // ===== Mobile Menu Toggle =====
-        hamburger.addEventListener("click", () => {
-          nav.classList.toggle("active");
-        });
-        document.addEventListener('DOMContentLoaded', () => {
-            const hamburger = document.querySelector('.hamburger');
-            const navMenu = document.querySelector('.nav-menu');
-
-            if (hamburger) {
-                hamburger.addEventListener('click', () => {
-                    navMenu.classList.toggle('active');
-                });
+    const animateCounter = (counter) => {
+        const target = +counter.getAttribute('data-target');
+        const updateCount = () => {
+            const count = +counter.innerText;
+            const increment = target / speed;
+            if (count < target) {
+                counter.innerText = Math.ceil(count + increment);
+                setTimeout(updateCount, 1);
+            } else {
+                counter.innerText = target;
             }
-        });
-        
-        // testimonia
-         document.addEventListener("DOMContentLoaded", () => {
-        const userInfoTrack = document.querySelector(".user-info-track");
-        const sliderDots = document.querySelectorAll(".slider-controls .dot");
-        const slideInterval = 2000;
+        };
+        updateCount();
+    };
+    counters.forEach(animateCounter);
+});
 
-        let currentIndex = 0;
-        const totalSlides = sliderDots.length;
+// ============================================================
+// 2. ANIMATED TEXT ROTATION (Hero Section words)
+// ============================================================
+const words = ['MERN STACK', 'zapier', 'N8N AUTOMATION', 'GHL Setup','Web Assets ','A2P Compliance ','Snapshot Deployment','IT Solution', 'Twilio', 'WordPress'];
+let currentIndex = 0;
+const animatedText = document.getElementById('animatedText');
 
+function changeWord() {
+    if(animatedText) {
+        animatedText.classList.add('fade-out');
+        setTimeout(() => {
+            currentIndex = (currentIndex + 1) % words.length;
+            animatedText.textContent = words[currentIndex];
+            animatedText.classList.remove('fade-out');
+        }, 250);
+    }
+}
+setInterval(changeWord, 2500);
+
+// ============================================================
+// 3. UI HOVER EFFECTS (Buttons & Navigation)
+// ============================================================
+const scheduleBtn = document.querySelector('.schedule-btn');
+if(scheduleBtn) {
+    scheduleBtn.addEventListener('mouseenter', function() { this.style.transform = 'translateY(-2px)'; });
+    scheduleBtn.addEventListener('mouseleave', function() { this.style.transform = 'translateY(0)'; });
+}
+
+const navLinks = document.querySelectorAll('.nav-link');
+navLinks.forEach(link => {
+    link.addEventListener('mouseenter', function() {
+        if (!this.classList.contains('active')) {
+            this.style.borderBottom = '2px solid transparent';
+            this.style.borderImage = 'linear-gradient(90deg, #3b82f6, transparent) 1';
+        }
+    });
+    link.addEventListener('mouseleave', function() {
+        if (!this.classList.contains('active')) { this.style.borderBottom = 'none'; }
+    });
+});
+
+// ============================================================
+// 4. HEADER SCROLL & MOBILE MENU LOGIC
+// ============================================================
+let lastScroll = 0;
+const header = document.querySelector(".header");
+const hamburger = document.querySelector(".hamburger");
+const nav = document.querySelector("nav");
+
+window.addEventListener("scroll", () => {
+    const currentScroll = window.pageYOffset;
+    if (header) {
+        if (currentScroll > lastScroll && currentScroll > 100) { header.classList.add("hide"); }
+        else { header.classList.remove("hide"); }
+    }
+    lastScroll = currentScroll;
+});
+
+if (hamburger && nav) {
+    hamburger.addEventListener("click", () => { nav.classList.toggle("active"); });
+}
+
+// ============================================================
+// 5. TESTIMONIAL SLIDER LOGIC
+// ============================================================
+document.addEventListener("DOMContentLoaded", () => {
+    const userInfoTrack = document.querySelector(".user-info-track");
+    const sliderDots = document.querySelectorAll(".slider-controls .dot");
+    if (userInfoTrack && sliderDots.length > 0) {
+        let idx = 0;
         function updateSlider() {
-            const userInfoOffset = -(currentIndex * 100);
-
-            userInfoTrack.style.transform = `translateX(${userInfoOffset}%)`;
-
-            sliderDots.forEach((dot, i) => {
-                dot.classList.toggle("active", i === currentIndex);
-            });
+            userInfoTrack.style.transform = `translateX(${-idx * 100}%)`;
+            sliderDots.forEach((dot, i) => dot.classList.toggle("active", i === idx));
         }
-
-        function nextSlide() {
-            currentIndex = (currentIndex + 1) % totalSlides;
+        setInterval(() => {
+            idx = (idx + 1) % sliderDots.length;
             updateSlider();
+        }, 2000);
+    }
+});
+
+// ============================================================
+// 6. SWIPER & PROCESS STEPS LOGIC
+// ============================================================
+var serviceSwiper = new Swiper(".homeServiceSwiper", {
+    slidesPerView: 3, spaceBetween: 20, loop: true,
+    autoplay: { delay: 2000, disableOnInteraction: false },
+    breakpoints: { 0: { slidesPerView: 1 }, 768: { slidesPerView: 2 }, 1024: { slidesPerView: 3 } }
+});
+
+const processSteps = document.querySelectorAll('.process-step');
+processSteps.forEach((step) => {
+    step.addEventListener('mouseenter', function() {
+        const currentNum = parseInt(this.dataset.step);
+        processSteps.forEach(s => {
+            s.querySelector('.step-icon-container').classList.remove('hovered');
+            s.classList.remove('line-active');
+        });
+        for (let i = 0; i < currentNum; i++) {
+            processSteps[i].querySelector('.step-icon-container').classList.add('hovered');
+            if (i < currentNum - 1) processSteps[i].classList.add('line-active');
         }
-
-        let autoSlide = setInterval(nextSlide, slideInterval);
-
-        sliderDots.forEach((dot, i) => {
-            dot.addEventListener("click", () => {
-                clearInterval(autoSlide);
-                currentIndex = i;
-                updateSlider();
-                autoSlide = setInterval(nextSlide, slideInterval);
-            });
-        });
-
-        updateSlider();
-      });
-
-       // service2
-       var serviceSwiper = new Swiper(".homeServiceSwiper", {
-  slidesPerView: 3,
-  spaceBetween: 20,
-  loop: true,
-  autoplay: {
-    delay: 2000,
-    disableOnInteraction: false,
-    pauseOnMouseEnter: true
-  },
-  breakpoints: {
-    0: { slidesPerView: 1 },   // mobile
-    768: { slidesPerView: 2 }, // tablet
-    1024: { slidesPerView: 3 } // desktop
-  }
-});
-/**project2 */
-const filterButtons = document.querySelectorAll('.filter-btn');
-    const projectsContainer = document.getElementById('projects-container');
-    const projectCards = document.querySelectorAll('.project-card');
-
-    filterButtons.forEach(button => {
-        button.addEventListener('click', () => {
-            const filterValue = button.dataset.filter;
-            
-            // Show/hide cards based on filter
-            projectCards.forEach(card => {
-                const cardCategory = card.dataset.category;
-                if (filterValue === 'all' || cardCategory === filterValue) {
-                    card.style.display = 'block';
-                } else {
-                    card.style.display = 'none';
-                }
-            });
-        });
     });
-    
-
-
-    document.addEventListener('DOMContentLoaded', function() {
-    const processSteps = document.querySelectorAll('.process-step');
-
-    processSteps.forEach((step, index) => {
-        step.addEventListener('mouseenter', function() {
-            const currentStepNumber = parseInt(this.dataset.step);
-
-            processSteps.forEach(s => {
-                s.querySelector('.step-icon-container').classList.remove('hovered');
-                s.classList.remove('line-active');
-            });
-
-            for (let i = 0; i < currentStepNumber; i++) {
-                const stepToActivate = processSteps[i];
-                stepToActivate.querySelector('.step-icon-container').classList.add('hovered');
-                if (i < currentStepNumber - 1) {
-                    stepToActivate.classList.add('line-active');
-                }
-            }
-        });
-
-        step.addEventListener('mouseleave', function() {
-            processSteps.forEach(s => {
-                s.querySelector('.step-icon-container').classList.remove('hovered');
-                s.classList.remove('line-active');
-            });
+    step.addEventListener('mouseleave', function() {
+        processSteps.forEach(s => {
+            s.querySelector('.step-icon-container').classList.remove('hovered');
+            s.classList.remove('line-active');
         });
     });
 });
 
-
-
+// ============================================================
+// 7. START: PROJECT FILTERING (Orange Theme #E57A00)
+// ============================================================
 document.addEventListener("DOMContentLoaded", function() {
     const filterButtons = document.querySelectorAll(".filter-btn");
     const projectCards = document.querySelectorAll("#projects-container > a");
@@ -251,6 +144,7 @@ document.addEventListener("DOMContentLoaded", function() {
         button.addEventListener("click", () => {
             const filter = button.getAttribute("data-filter");
 
+            // Card hide/show logic
             projectCards.forEach(card => {
                 const category = card.getAttribute("data-category");
                 if (filter === "all" || category === filter) {
@@ -260,12 +154,14 @@ document.addEventListener("DOMContentLoaded", function() {
                 }
             });
 
-            // Active button highlight
-            filterButtons.forEach(btn => btn.classList.remove("bg-lime-500", "text-white"));
-            button.classList.add("bg-lime-500", "text-white");
+            // Highlight active button with Orange color #E57A00
+            filterButtons.forEach(btn => {
+                btn.classList.remove("bg-[#E57A00]", "text-white", "border-[#E57A00]");
+            });
+            button.classList.add("bg-[#E57A00]", "text-white", "border-[#E57A00]");
         });
     });
 });
-
-
-
+// ============================================================
+// END: ALL JAVASCRIPT LOGIC
+// ============================================================
